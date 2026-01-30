@@ -55,10 +55,11 @@ python3 qr.py
 ```
 
 ### One line command
-```bash
+```
 apt update && apt upgrade -y
 pkg install python git -y
 pip3 install qrcode pillow
 git clone https://github.com/surya404root/QR-Code-Generator.git
 cd QR-Code-Generator
 python3 qr.py
+```
